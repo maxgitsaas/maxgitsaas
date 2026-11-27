@@ -1,16 +1,30 @@
-## Hi there 👋
+# About me
 
-<!--
-**maxgitsaas/maxgitsaas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Global Business student with an interest in software engineering, applied AI, business automation and entrepreneurship.
 
-Here are some ideas to get you started:
+Through independent projects, I explore how technology can solve practical business problems, combining business analysis, technical implementation and evidence-based decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+### [Supplier Quote Comparator](https://github.com/maxgitsaas/supplier-quote-comparator-portfolio)
+
+A full-stack web application for comparing supplier quotations and supporting procurement decisions through structured data, cost calculations and delivery-time comparisons.
+
+**Technologies:** Next.js, React, JavaScript, Prisma, PostgreSQL
+
+[Explore the repository](https://github.com/maxgitsaas/supplier-quote-comparator-portfolio) · [Watch the demonstration (German)](https://youtu.be/IkND-Rw3Vr4)
+
+### [Practical Guitar Theory](https://github.com/maxgitsaas/practical-guitar-theory)
+
+An independent digital product and market-validation project combining website development, analytics integration, paid acquisition and commercial feasibility analysis.
+
+**Technologies:** WordPress, Elementor Pro, Google Tag Manager, GA4, Google Ads
+
+[Explore the repository](https://github.com/maxgitsaas/practical-guitar-theory) · [Read the case study](https://github.com/maxgitsaas/practical-guitar-theory/blob/main/CASE_STUDY.md)
+
+## Current areas of interest
+
+- Software engineering and full-stack development
+- Applied AI and business process automation
+- Digital product development
+- Entrepreneurship and business development
